@@ -28,7 +28,7 @@
 
 | Project | Description | Stack |
 | --- | --- | --- |
-| [Controlador de Gastos](https://github.com/KaikyPr/controlador-de-gastos) | Personal finance REST API (in development) | Java, Spring Boot, PostgreSQL |
+| [Moneypólio](https://github.com/KaikyPr/moneypolio) | Personal finance REST API (in development) | Java, Spring Boot, PostgreSQL |
 
 ## 📫 Contact
 
